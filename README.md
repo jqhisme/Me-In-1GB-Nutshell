@@ -1,6 +1,6 @@
 # Work in Progress
 # Me in 1GB Nutshell
-Fine tuning a small language model on all my resume and cover letters, and put it on a single board controller with 1GB of RAM.
+Fine tuning a small language model on all my resumes and cover letters, and put it on a single board controller with 1GB of RAM.
 
 ![Main Img](assets/main.gif)
 
