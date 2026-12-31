@@ -3,9 +3,7 @@ Fine tuning a small language model on all my resumes and cover letters, and put 
 
 ![Main Img](assets/main.gif)
 
-# Dependencies
-
-# Single Board Computer Setup Guide
+# Single Board Computer Setup 
 Refer to [Setup Guide](setup.md) for setup instructions.
 
 # Training
