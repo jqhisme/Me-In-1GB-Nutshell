@@ -141,8 +141,14 @@ class OptionalHidKeyboardWriter:
 
     def _close(self) -> None:
         if self.writer is not None:
-            self.writer.__exit__(None, None, None)
+            writer = self.writer
             self.writer = None
+            try:
+                writer.__exit__(None, None, None)
+            except OSError as exc:
+                # The gadget may shut down between a failed write and close.
+                if exc.errno not in USB_DISCONNECT_ERRNOS:
+                    raise
 
     def send_character(self, character: str) -> None:
         if time.monotonic() < self.retry_at:
