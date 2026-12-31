@@ -1,5 +1,5 @@
 # Setup Guide for Me-In-1GB-Nutshell
-This is the guideline for setting up the single board controller.
+This is the guideline for setting up the single board controller, using radxa zero 2 as an example
 
 
 ## 1 Install Armbian
